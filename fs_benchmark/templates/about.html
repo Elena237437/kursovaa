@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>О проекте и авторе — FS Benchmark</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="app-header">
+    <div>FS Benchmark <small>Исследование файловой системы</small></div>
+    <a class="header-link" href="{{ url_for('index' if g.user else 'login') }}">{{ 'К экспериментам' if g.user else 'Вход в систему' }}</a>
+  </header>
+  <main class="auth-main">
+    <section>
+      <h1>О проекте и авторе</h1>
+      <p>FS Benchmark помогает выяснить, как количество файлов влияет на время чтения, записи, поиска и других файловых операций. Приложение создаёт тестовые файлы, измеряет время операций, показывает результаты на графиках и позволяет выгрузить замеры в CSV.</p>
+      <p>Автор проекта — Политова Елена.</p>
+      <a href="https://github.com/Elena237437/kursovaa">Репозиторий проекта на GitHub</a>
+    </section>
+  </main>
+</body>
+</html>
